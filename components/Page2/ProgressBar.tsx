@@ -1,0 +1,23 @@
+import styled from "styled-components";
+
+const ProgressBar = () => (
+  <Container>
+    <Progress />
+  </Container>
+);
+
+const Container = styled.div`
+  position: relative;
+  height: 0.3rem;
+  width: 60%;
+  margin-bottom: 2rem;
+`;
+
+const Progress = styled.div`
+  height: 0.3rem;
+  background: ${({ theme }) => theme.color.gradient};
+  position: absolute;
+  animation: progress 4s infinite;
+`;
+
+export default ProgressBar;
